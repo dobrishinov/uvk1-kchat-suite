@@ -621,7 +621,7 @@ BATTERY 30 %, SCREEN KEYS ONLY) - или отделна радиостанция
 
 **Ръчно (браузър):**
 
-1. Отворете `radio-emulator-v28.html` в Chrome или Edge.
+1. Отворете емулатора онлайн (https://dobrishinov.github.io/uvk1-app-bench/) или `radio-emulator-v28.html` в Chrome или Edge.
 2. Всяка радиостанция е отделен раздел: отворете няколко (Radio 1, 2, ...); делят един ефир.
 3. Във всяка: раздел Apps, инсталирайте `KChat.app` (или KLink / KRelay), пуснете го.
 4. Раздел Radio: различна позивна на всяка; една и съща честота и лента на VFO.

@@ -8,6 +8,9 @@ share one frame format on one simplex frequency:
 
 ![KChat, KLink, KRelay](docs/images/suite.png)
 
+**Try them without radios:** open the [UV-K1 app bench online](https://dobrishinov.github.io/uvk1-app-bench/), install the three `.app` files
+(from Releases) and open one tab per radio: the tabs share one air.
+
 | App | For | Read |
 |---|---|---|
 | [**KChat**](kchat/) 3.4 | Messages of up to 32 characters to everyone or to one station, with delivery reports | [kchat/README.md](kchat/README.md) |

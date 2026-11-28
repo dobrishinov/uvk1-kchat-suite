@@ -620,7 +620,7 @@ real `.app` files on the real firmware in a browser, several radios on one share
 
 **By hand (browser):**
 
-1. Open `radio-emulator-v28.html` in Chrome or Edge.
+1. Open the bench online (https://dobrishinov.github.io/uvk1-app-bench/) or `radio-emulator-v28.html` in Chrome or Edge.
 2. Each radio is a tab of its own: open several (Radio 1, 2, ...); they share one air.
 3. In each: Apps tab, install `KChat.app` (or KLink / KRelay), start it.
 4. Radio tab: a different callsign on each; the same VFO frequency and bandwidth.
