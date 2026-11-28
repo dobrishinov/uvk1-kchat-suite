@@ -19,7 +19,8 @@ function seeded(seed) {                                   // mulberry32
 }
 const random0 = Math.random;
 function makeNet(appFile, calls, opts = {}) {
-  Math.random = opts.seed !== undefined ? seeded(opts.seed) : random0;
+  const seed = opts.seed !== undefined ? opts.seed : process.env.SEED !== undefined ? Number(process.env.SEED) : undefined;
+  Math.random = seed !== undefined ? seeded(seed) : random0;   /* (SEED=: every test repeats exactly; tools/ci.sh sets it) */
   const appFiles = Array.isArray(appFile) ? appFile : calls.map(() => appFile);   // one app for all, or one each
   const radios = calls.map((call, k) => {
     const app = parseApp(new Uint8Array(fs.readFileSync(appFiles[k])));

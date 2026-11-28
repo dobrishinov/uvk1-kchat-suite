@@ -3,6 +3,9 @@
 # repository); a test fails when its output has FAIL / FAULT / "short" or lacks PASS.
 cd "$(dirname "$0")/.."
 bad=0
+# one fixed random seed for every test that does not choose its own: the results repeat exactly, run after
+# run (unseeded, test_klink lost a PONG about one run in ten, and GitHub's check failed now and then)
+export SEED=${SEED:-1}
 # the apps' state addresses, from the builds (tests read the apps' memory there)
 g() { arm-none-eabi-nm "$1" 2>/dev/null | awk '$3 == "G" { print "0x" $1 }'; }
 [ -f kchat/kchat.elf ] && export GADDR=$(g kchat/kchat.elf)

@@ -10,9 +10,9 @@ share one frame format on one simplex frequency:
 
 | App | For | Read |
 |---|---|---|
-| [**KChat**](kchat/) 3.3 | Messages of up to 32 characters to everyone or to one station, with delivery reports | [kchat/README.md](kchat/README.md) |
-| [**KLink**](klink/) 2.1 | Who is around: the signal both ways, batteries, how often each one answers | [klink/README.md](klink/README.md) |
-| [**KRelay**](krelay/) 1.3 | A radio on a high spot that repeats every frame once, so two groups out of each other's reach can talk | [krelay/README.md](krelay/README.md) |
+| [**KChat**](kchat/) 3.4 | Messages of up to 32 characters to everyone or to one station, with delivery reports | [kchat/README.md](kchat/README.md) |
+| [**KLink**](klink/) 2.3 | Who is around: the signal both ways, batteries, how often each one answers | [klink/README.md](klink/README.md) |
+| [**KRelay**](krelay/) 1.4 | A radio on a high spot that repeats every frame once, so two groups out of each other's reach can talk | [krelay/README.md](krelay/README.md) |
 
 **The manual** - every screen, key and setting, the protocol, all the timings, set-ups for 2 to 10
 radios, strategies, limits, troubleshooting and testing: [English](docs/MANUAL.md) ·
@@ -45,8 +45,9 @@ The tables behind these (2-10 radios, with and without a relay) are in
 
 ## Status
 
-KChat 1.4 and 2.x were used on real radios (13 of 13 messages; six radios). The relay releases
-(KChat 3.x, KLink 1.8+, KRelay) are tested in the
+KChat 1.4 and 2.x were used on real radios (13 of 13 messages; six radios), and release 6 has been
+tried on radios too; more trials over time. The relay releases (KChat 3.x, KLink 1.8+, KRelay) are
+tested in the
 [UV-K1 app bench](https://github.com/dobrishinov/uvk1-app-bench) - the emulator that runs these
 `.app` files on the real firmware, several radios on one air - with 127 runs of 2-10 radios and
 random-key tests without a fault. Reports from real radios are welcome.
