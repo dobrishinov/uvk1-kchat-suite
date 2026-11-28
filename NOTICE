@@ -1,0 +1,7 @@
+KChat suite (KChat, KLink, KRelay), overlay apps for the F4HWN firmware (Quansheng UV-K1 / UV-K5 V3)
+Copyright 2026 Georgi Dobrishinov
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The radio's modem is driven as in "SMS for fun" (https://github.com/tazepic/SMS-for-fun), whose
+working sequence on these radios was the reference.

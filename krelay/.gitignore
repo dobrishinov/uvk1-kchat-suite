@@ -1,0 +1,6 @@
+*.elf
+*.bin
+*.map
+krelay_assets.h
+krelay_assets.bin
+krelay_*.json

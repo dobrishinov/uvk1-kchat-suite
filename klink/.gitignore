@@ -1,0 +1,7 @@
+*.elf
+*.bin
+*.map
+klink_assets.h
+klink_assets.bin
+klink_*.png
+klink_*.json

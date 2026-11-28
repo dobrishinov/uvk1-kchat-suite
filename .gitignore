@@ -1,0 +1,11 @@
+# build outputs (the .app files go to the Releases page)
+*.app
+*.elf
+*.bin
+*.map
+*_assets.h
+*_assets.bin
+__pycache__/
+tests/*.png
+matrix.jsonl
+tools/doc/screens.json

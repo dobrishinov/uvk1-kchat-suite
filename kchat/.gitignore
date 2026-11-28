@@ -1,0 +1,8 @@
+*.elf
+*.bin
+*.map
+kchat_assets.h
+kchat_assets.bin
+kchat_*.png
+*_blob.bin
+kchat_*.json

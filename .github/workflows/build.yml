@@ -1,0 +1,48 @@
+name: Build
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Toolchain
+        run: sudo apt-get update && sudo apt-get install -y gcc-arm-none-eabi python3
+      - name: KChat
+        run: cd kchat && ./build.sh
+      - name: KLink
+        run: cd klink && ./build.sh
+      - name: KRelay
+        run: cd krelay && ./build.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: apps
+          path: |
+            kchat/KChat.app
+            klink/KLink.app
+            krelay/KRelay.app
+
+  test:
+    runs-on: ubuntu-24.04
+    needs: build
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: dobrishinov/uvk1-app-bench
+          path: uvk1-app-bench
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Toolchain
+        run: sudo apt-get update && sudo apt-get install -y gcc-arm-none-eabi python3
+      - name: Build
+        run: (cd kchat && ./build.sh) && (cd klink && ./build.sh) && (cd krelay && ./build.sh)
+      - name: Tests
+        env:
+          WEB: ${{ github.workspace }}/uvk1-app-bench/web
+        run: tools/ci.sh
