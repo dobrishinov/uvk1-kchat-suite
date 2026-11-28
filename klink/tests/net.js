@@ -43,5 +43,7 @@ module.exports = { makeNet };
 module.exports.savePng = function (radios, file) {
   const fs = require('fs'), os = require('os'), tmp = path.join(os.tmpdir(), 'kchat_lcd.json');
   fs.writeFileSync(tmp, JSON.stringify(radios.map((r) => ({ name: r.name, lcd: Array.from(r.lcd) }))));
-  require('child_process').execFileSync('python3', [path.join(__dirname, 'png.py'), tmp, file]);
+  try { require('child_process').execFileSync('python3', [path.join(__dirname, 'png.py'), tmp, file], { stdio: 'pipe' }); }
+  catch (e) { console.log(`(no picture: ${path.basename(file)} needs Python 3 with Pillow)`); }   /* the picture is for people only:
+                                                            a test passes or fails on its checks (GitHub's runner has no Pillow) */
 };
