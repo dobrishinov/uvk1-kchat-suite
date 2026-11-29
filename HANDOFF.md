@@ -25,7 +25,7 @@ Earlier hand-offs are in the git history; each app's CHANGELOG.md has every vers
 | KLink - the stations around, PING / PONG, the link both ways | **2.3** | `klink/`, Releases `KLink-2.3.app` |
 | KRelay - a relay (one hop) for KChat and KLink | **1.4** | `krelay/`, Releases `KRelay-1.4.app` |
 | The manual (EN, BG): screens, keys, settings, protocol, timings, nets of 2-10, strategies | | `docs/MANUAL.md`, `docs/MANUAL.bg.md` |
-| UV-K1 app bench (the emulator; separate repository) | **v28** | github.com/dobrishinov/uvk1-app-bench, online at dobrishinov.github.io/uvk1-app-bench |
+| UV-K1 app bench (the emulator; separate repository) | **v29** | github.com/dobrishinov/uvk1-app-bench, online at dobrishinov.github.io/uvk1-app-bench |
 | Thermo (separate repository, not part of the suite) | 1.1 | github.com/dobrishinov/uvk1-thermo |
 
 All three apps of release 6 belong together. Releases 2-5 talk to them (the same `K3` frames), but

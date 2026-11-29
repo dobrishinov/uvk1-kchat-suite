@@ -8,8 +8,8 @@ share one frame format on one simplex frequency:
 
 ![KChat, KLink, KRelay](docs/images/suite.png)
 
-**Try them without radios:** open the [UV-K1 app bench online](https://dobrishinov.github.io/uvk1-app-bench/), install the three `.app` files
-(from Releases) and open one tab per radio: the tabs share one air.
+**Try them without radios:** open the [UV-K1 app bench online](https://dobrishinov.github.io/uvk1-app-bench/), add KChat, KLink and KRelay from
+Apps -> Add an app -> Community (or install the `.app` files from Releases), one browser tab per radio: the tabs share one air.
 
 | App | For | Read |
 |---|---|---|
